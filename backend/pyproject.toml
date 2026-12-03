@@ -1,0 +1,10 @@
+[project]
+name = "pdatascanner"
+version = "0.1.0"
+description = "Prediction-market volume, awakening, fresh listing, and cross-venue radar powered by pdata.world"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+asyncio_mode = "auto"
